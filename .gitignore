@@ -1,0 +1,18 @@
+# Environments
+venv/
+env/
+.env
+
+# Python compilation files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database
+forklifts.db
+
+# Logs and IDEs
+*.log
+.vscode/
+.idea/
